@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SkyBrew Coffee</title>
+  <meta name="description" content="SkyBrew roasts small batches of coffee and delivers it fresh to your door every week.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <a class="brand" href="#home">SkyBrew</a>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+    <label for="nav-toggle" class="nav-btn" aria-hidden="true"><span></span></label>
+
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h1>Brew better mornings</h1>
+        <p>Fresh coffee delivered to your door, every week.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">See this week's coffee</a>
+          <a class="btn btn-ghost" href="#contact">Start a subscription</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENU / BEST SELLERS ============ -->
+    <section id="menu" class="section">
+      <div class="section-head">
+        <h2>Best sellers this week</h2>
+        <p>Roasted on Monday, brewed fresh in our shop or packed for your doorstep.</p>
+      </div>
+
+      <div class="menu-grid">
+
+        <article class="product">
+          <img class="product-img" src="images/coffee splash 2.jpg" alt="A takeaway coffee cup with the lid popping off and coffee splashing out" style="object-position:center" loading="lazy">
+          <h3>Sky Brew to Go</h3>
+          <p>Our house roast in a cup you can take anywhere. Bold, smooth and ready in a minute.</p>
+          <div class="product-foot">
+            <span class="price">KES 300</span>
+            <a href="#contact" class="btn btn-small">Order</a>
+          </div>
+        </article>
+
+        <article class="product">
+          <img class="product-img" src="images/coffee biscuit.jpg" alt="A coffee biscuit being dunked into a fresh espresso" style="object-position:center 55%" loading="lazy">
+          <h3>Espresso and Biscuit</h3>
+          <p>A rich double espresso served with a crunchy coffee biscuit for dunking.</p>
+          <div class="product-foot">
+            <span class="price">KES 400</span>
+            <a href="#contact" class="btn btn-small">Order</a>
+          </div>
+        </article>
+
+        <article class="product">
+          <img class="product-img" src="images/coffee pancake taco4.jpg" alt="A stack of pancakes topped with cherries next to a cup of black coffee" style="object-position:center" loading="lazy">
+          <h3>Pancakes and Black Coffee</h3>
+          <p>Fluffy pancakes with syrup and cherries, plus a cup of our filter coffee.</p>
+          <div class="product-foot">
+            <span class="price">KES 650</span>
+            <a href="#contact" class="btn btn-small">Order</a>
+          </div>
+        </article>
+
+        <article class="product">
+          <img class="product-img" src="images/coffee croissant 3.jpg" alt="A latte with heart-shaped foam art beside a golden croissant" style="object-position:center 42%" loading="lazy">
+          <h3>Latte and Croissant</h3>
+          <p>A velvety latte with latte art and a buttery croissant baked this morning.</p>
+          <div class="product-foot">
+            <span class="price">KES 550</span>
+            <a href="#contact" class="btn btn-small">Order</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ ABOUT + FEATURES ============ -->
+    <section id="about" class="section about">
+      <div class="about-story">
+        <h2>Coffee that starts the day, not just fuels it</h2>
+        <p>SkyBrew began with one small roaster and a simple idea: coffee tastes best in the first week after roasting. So we roast in small batches and send it out right away, instead of letting it sit on a shelf.</p>
+        <p>Whether you drop by the shop or get a bag delivered every week, you get the same fresh cup.</p>
+      </div>
+
+      <ul class="features">
+        <li>
+          <h3>Roasted Monday, delivered Tuesday</h3>
+          <p>Your beans leave the roaster within a day, so the flavour is still at its peak when they arrive.</p>
+        </li>
+        <li>
+          <h3>Single-origin beans</h3>
+          <p>We buy directly from farms we know and tell you exactly where each bag comes from.</p>
+        </li>
+        <li>
+          <h3>Pause or cancel anytime</h3>
+          <p>Going away for a week? Skip a delivery with one message. No fees, no forms.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section id="gallery" class="section gallery-section">
+      <div class="section-head">
+        <h2>Inside SkyBrew</h2>
+        <p>A look at the roastery, the bar and the people behind your cup.</p>
+      </div>
+
+      <div class="gallery">
+        <figure class="tile tile-a">
+          <img src="images/img4.png" alt="Pour-over coffee dripping through a filter onto a scale" style="object-position:center 38%" loading="lazy">
+          <figcaption>Slow pour-over brewing</figcaption>
+        </figure>
+        <figure class="tile tile-b">
+          <img src="images/img6.png" alt="A tall glass of whipped dalgona coffee topped with an Oreo cookie" style="object-position:center 18%" loading="lazy">
+          <figcaption>Oreo dalgona</figcaption>
+        </figure>
+        <figure class="tile tile-c">
+          <img src="images/img2.png" alt="A chocolate coffee shake topped with coffee beans and a glass straw" style="object-position:center 36%" loading="lazy">
+          <figcaption>Mocha shake</figcaption>
+        </figure>
+        <figure class="tile tile-d">
+          <img src="images/img3.png" alt="Two iced coffees in a tray with a chocolate cookie" style="object-position:center" loading="lazy">
+          <figcaption>Iced coffee and cookies</figcaption>
+        </figure>
+        <figure class="tile tile-e">
+          <img src="images/img5.png" alt="Iced coffee in a glass jar next to a jug of milk and coffee beans" style="object-position:center 35%" loading="lazy">
+          <figcaption>Milk, ice and coffee</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section id="reviews" class="section reviews">
+      <div class="section-head">
+        <h2>What our customers say</h2>
+      </div>
+
+      <div class="quotes">
+        <blockquote>
+          <p>I used to dread Mondays. Now I look forward to the Tuesday delivery more than anything else in my week.</p>
+          <footer>Amina W., Kilimani</footer>
+        </blockquote>
+        <blockquote>
+          <p>The Honey Cortado is the best coffee I've had in the city, and the bag still smelled roasted when it arrived.</p>
+          <footer>Brian O., Westlands</footer>
+        </blockquote>
+        <blockquote>
+          <p>Skipping a week takes one WhatsApp message. That alone made me subscribe.</p>
+          <footer>Grace M., Lavington</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section contact">
+      <div class="contact-info">
+        <h2>Order or say hello</h2>
+        <p>Tell us what you'd like and we'll reply within a day.</p>
+
+        <dl>
+          <dt>Visit</dt>
+          <dd>Your street address, Nairobi</dd>
+          <dt>Call or WhatsApp</dt>
+          <dd><a href="tel:+254143038265">+254 143 038 265</a></dd>
+          <dt>Email</dt>
+          <dd><a href="mailto:hello@skybrew.co.ke">hello@skybrew.co.ke</a></dd>
+          <dt>Opening hours</dt>
+          <dd>Mon to Fri 6:30am to 6pm<br>Sat and Sun 8am to 4pm</dd>
+        </dl>
+      </div>
+
+      <!-- Replace action="#" with your form service URL (Formspree, Netlify Forms, etc.) -->
+      <form class="contact-form" action="#" method="post">
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" required autocomplete="name">
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required autocomplete="email">
+
+        <label for="topic">What can we help with?</label>
+        <select id="topic" name="topic">
+          <option>Start a weekly subscription</option>
+          <option>Place a one-time order</option>
+          <option>Book a table</option>
+          <option>Something else</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <button type="submit" class="btn btn-primary">Send message</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <a class="brand" href="#home">SkyBrew</a>
+      <p>Fresh coffee, every week.</p>
+    </div>
+
+    <ul class="socials" aria-label="Social media">
+      <li><a href="#">Instagram</a></li>
+      <li><a href="#">Facebook</a></li>
+      <li><a href="#">X</a></li>
+      <li><a href="#">WhatsApp</a></li>
+    </ul>
+
+    <p class="copyright">&copy; 2026 SkyBrew Coffee</p>
+  </footer>
+
+</body>
+</html>
